@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with black and gold OKLCH color system, custom utility classes for sections, headings, and gold gradients with smooth scroll behavior.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with black/gold color tokens, custom shadows (gold-glow), animations (fade-in), and Inter font family.",
+  "frontend/src/App.tsx": "Main application component that renders the complete single-page layout with header, all sections (hero, about, services, pricing, contact), and footer.",
+  "frontend/src/components/EnergyFitnessHeader.tsx": "Sticky navigation header with logo, smooth-scroll menu links, mobile responsive menu, and prominent \"Join Now\" CTA button.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section with background image overlay, logo badge, main heading, stats grid, and dual CTA buttons for getting started.",
+  "frontend/src/components/sections/AboutSection.tsx": "About section featuring gym values in card grid, two-column layout with descriptive text and logo display.",
+  "frontend/src/components/sections/ServicesSection.tsx": "Services section displaying six service cards (strength training, cardio, personal training, HIIT, 24/7 access, challenges) with icons and feature lists.",
+  "frontend/src/components/sections/PricingSection.tsx": "Pricing section with featured membership card showing Rs. 1500/month, included features checklist, and CTA button scrolling to contact.",
+  "frontend/src/components/sections/ContactSection.tsx": "Contact section with contact info cards, validated contact form (name, email/phone, message), and success confirmation message.",
+  "frontend/src/components/sections/SectionShell.tsx": "Reusable section wrapper component providing consistent padding, container width, centered title/subtitle layout for all page sections.",
+  "frontend/src/components/Footer.tsx": "Footer component with branding, social links, quick navigation, contact info, and caffeine.ai attribution with UTM tracking."
+}

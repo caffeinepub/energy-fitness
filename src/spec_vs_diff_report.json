@@ -1,0 +1,59 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-12T11:26:13.704Z",
+  "summary": "Most requested frontend sections (header nav, hero, about, services, pricing with Rs. 1500 and CTA, contact placeholders + client-side validation) and a black/gold theme appear to be implemented. However, required generated image assets are only referenced (not added), and Internet Identity / authentication-related code was added despite being a stated non-goal.",
+  "missing_requirements": [
+    {
+      "id": "REQ-5",
+      "requirement": "Generate and include static image assets (hero background and logo) under frontend/public/assets/generated and reference them from the frontend.",
+      "reason": "The UI references the required image paths, but the diff does not show the actual image files being added under frontend/public/assets/generated.",
+      "evidence": [
+        "frontend/src/components/sections/HeroSection.tsx (references /assets/generated/energy-fitness-hero-bg.dim_1920x1080.png)",
+        "frontend/src/components/EnergyFitnessHeader.tsx (references /assets/generated/energy-fitness-logo.dim_512x512.png)",
+        "frontend/src/components/Footer.tsx (references /assets/generated/energy-fitness-logo.dim_512x512.png)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity / authentication integration (third-party auth) added via provider/hooks and actor creation logic.",
+      "reason": "BuildRequest explicitly lists third-party authentication (including social logins) as a non-goal; no requirements requested any authentication. Diff adds Internet Identity provider and hooks.",
+      "evidence": [
+        "frontend/src/main.tsx (wraps app in InternetIdentityProvider)",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Added a backend Motoko actor file even though backend features were not required for the marketing site.",
+      "reason": "BuildRequest says to only add backend features if required; the site requirements are frontend-only (pricing/contact form client-side). Diff adds backend/main.mo (empty actor).",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/EnergyFitnessHeader.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/sections/AboutSection.tsx",
+    "frontend/src/components/sections/ContactSection.tsx",
+    "frontend/src/components/sections/HeroSection.tsx",
+    "frontend/src/components/sections/PricingSection.tsx",
+    "frontend/src/components/sections/SectionShell.tsx",
+    "frontend/src/components/sections/ServicesSection.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

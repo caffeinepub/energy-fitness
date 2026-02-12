@@ -1,0 +1,142 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Energy Fitness single-page marketing site (black & gold) with pricing and contact",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a responsive single-page marketing layout for Energy Fitness with in-page navigation to Home, About, Services, Pricing, and Contact sections.",
+      "acceptanceCriteria": [
+        "Homepage renders without errors on desktop and mobile widths.",
+        "Top navigation allows users to jump/scroll to each major section.",
+        "The gym name \"Energy Fitness\" is prominently displayed in the hero/header."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page React view that renders the Home (hero), About, Services, Pricing, and Contact sections with section anchors/ids and responsive layout. Use shadcn-ui components (e.g., Button/Card) for consistent UI primitives; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/EnergyFitnessHeader.tsx",
+          "operation": "create",
+          "description": "Create a sticky header with clear navigation links that scroll to each section (Home, About, Services, Pricing, Contact) and prominently displays the \"Energy Fitness\" name. Use shadcn-ui Button (or equivalent) for nav CTAs; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create a responsive hero section with the gym name prominently displayed and space to render the logo/hero imagery (wired in REQ-5). Use shadcn-ui Button for the primary hero CTA; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/sections/AboutSection.tsx",
+          "operation": "create",
+          "description": "Create the About section with English marketing copy and a responsive two-column (stacking on mobile) layout. Use shadcn-ui Card for content grouping if needed; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/sections/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Create the Services section with a small set of service cards (e.g., Strength Training, Cardio, Personal Training) and responsive grid behavior. Use shadcn-ui Card for service tiles; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Apply a consistent black-and-gold theme (colors, typography, spacing, buttons, cards) with strong contrast and readability across the entire page.",
+      "acceptanceCriteria": [
+        "Primary background(s) are black/dark and primary accents (buttons/highlights/borders) are gold.",
+        "Text contrast meets readability expectations (no gold text on white, no low-contrast gray-on-black blocks).",
+        "Buttons/links/section headings follow a consistent style system across the page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define global theme tokens and base styles for a black background with gold accents (including link/button states, section spacing, and readable text colors). Ensure defaults support strong contrast and consistent typography."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme (as needed) to support named black/gold design tokens (or map to existing CSS variables) so section headings, buttons, and card accents can be styled consistently across the site."
+        },
+        {
+          "path": "frontend/src/components/sections/SectionShell.tsx",
+          "operation": "create",
+          "description": "Create a small reusable wrapper for consistent section padding, max-width, and heading styles to enforce the black-and-gold design system across all sections (used by About/Services/Pricing/Contact)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a Pricing section showing the monthly fee as \"Rs. 1500\" with a visible CTA that routes users to Contact details (scroll).",
+      "acceptanceCriteria": [
+        "Pricing section displays \"Rs. 1500\" exactly as the monthly fee.",
+        "The pricing card/area includes a CTA button that scrolls to the Contact section or opens contact details.",
+        "No other currency is shown for the monthly fee."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/PricingSection.tsx",
+          "operation": "create",
+          "description": "Create the Pricing section with a clearly labeled monthly plan card that displays \"Rs. 1500\" exactly and includes a CTA button that scrolls to the Contact section. Use shadcn-ui Card and Button for the pricing UI; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the new PricingSection into the single-page layout in the correct order and ensure the Pricing section has a stable anchor id for navigation/scrolling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a Contact section with placeholders (phone/email/address) and a client-validated contact form UI that shows an in-app confirmation message after submit (no backend).",
+      "acceptanceCriteria": [
+        "Contact section includes visible placeholders for phone, email, and address.",
+        "Form has fields for name and message (and at least one of email/phone) and prevents submission when required fields are empty.",
+        "Submitting the form shows a clear in-app confirmation message (client-side only)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create the Contact section displaying placeholder phone/email/address and a form with required client-side validation (name, message, and at least one of email/phone). Use shadcn-ui Input/Textarea/Button (and optional Alert) to present fields, errors, and confirmation; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the ContactSection into the page and ensure it has a stable anchor id that the nav and Pricing CTA can scroll to."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Include generated static hero background and logo images under frontend/public/assets/generated and render them in the UI (hero + header/hero logo).",
+      "acceptanceCriteria": [
+        "Generated images exist under frontend/public/assets/generated and are referenced directly by the frontend (no backend image serving).",
+        "Hero section uses the hero image as a background or prominent visual.",
+        "Header/hero includes the generated logo image alongside the \"Energy Fitness\" name."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/energy-fitness-hero-bg.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the provided/generated hero background image asset at this exact path so the frontend can reference it as a static public asset."
+        },
+        {
+          "path": "frontend/public/assets/generated/energy-fitness-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the provided/generated logo mark image asset at this exact path so the frontend can reference it as a static public asset."
+        },
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Render the hero visual using frontend/public/assets/generated/energy-fitness-hero-bg.dim_1920x1080.png as a background or prominent image, and include the logo image frontend/public/assets/generated/energy-fitness-logo.dim_512x512.png within the hero area alongside the \"Energy Fitness\" name."
+        },
+        {
+          "path": "frontend/src/components/EnergyFitnessHeader.tsx",
+          "operation": "modify",
+          "description": "Include the logo image frontend/public/assets/generated/energy-fitness-logo.dim_512x512.png in the header brand area alongside the \"Energy Fitness\" name for consistent branding across the page."
+        }
+      ]
+    }
+  ]
+}

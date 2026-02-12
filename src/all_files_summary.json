@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no logic.",
+  "feature_evidence.json": "Feature evidence report mapping implemented site features to source files and components.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing responsibilities of key frontend files and components.",
+  "frontend/index.css": "Tailwind base styles defining OKLCH color variables, theme tokens, and global background/text rules.",
+  "frontend/index.html": "Base HTML file mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Root React component assembling header, sections, and footer into the single‑page layout.",
+  "frontend/src/components/EnergyFitnessHeader.tsx": "Responsive header with logo, smooth-scroll navigation, mobile menu, and Join Now CTA.",
+  "frontend/src/components/Footer.tsx": "Footer with branding, social links, quick navigation, and contact details.",
+  "frontend/src/components/sections/AboutSection.tsx": "About section describing gym mission and values with cards and imagery.",
+  "frontend/src/components/sections/ContactSection.tsx": "A contact form section with validation, contact info cards, and submission handling including reset behavior.",
+  "frontend/src/components/sections/HeroSection.tsx": "Displays the main hero banner with background image, headline, CTA buttons, and fitness stats.",
+  "frontend/src/components/sections/PricingSection.tsx": "Shows membership pricing with a feature list, highlighted monthly plan, and buttons to navigate to the contact section.",
+  "frontend/src/components/sections/SectionShell.tsx": "A layout wrapper component providing consistent section styling, titles, and optional subtitles.",
+  "frontend/src/components/sections/ServicesSection.tsx": "Renders a grid of service cards describing gym offerings with icons, descriptions, and feature lists.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous backend actor, refreshing dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity auth context, handling identity loading, login, logout, and status tracking.",
+  "frontend/src/index.css": "Defines Tailwind layers and custom OKLCH color variables for a black‑and‑gold theme plus utility classes for headings and layout.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and an Internet Identity provider.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom OKLCH color tokens, animations, typography, and plugins for the black‑and‑gold theme.",
+  "project_state.json": "Stores the project’s metadata, feature list, and image requirements for the Energy Fitness website."
+}

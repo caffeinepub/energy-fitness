@@ -1,0 +1,114 @@
+{
+  "kind": "build_request",
+  "title": "Energy Fitness gym website (black & gold) with pricing",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive, single-page marketing website for the gym named \"Energy Fitness\" with clear navigation to page sections (e.g., Home, About, Services, Pricing, Contact).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Build a website for a gym \nGym name - energy fitness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage renders without errors on desktop and mobile widths.",
+        "Top navigation allows users to jump/scroll to each major section.",
+        "The gym name \"Energy Fitness\" is prominently displayed in the hero/header."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a consistent black-and-gold visual theme across the site (colors, typography, spacing, buttons, cards) and ensure strong readability/contrast for all text.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Colour-black and golden"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary background(s) are black/dark and primary accents (buttons/highlights/borders) are gold.",
+        "Text contrast meets readability expectations (no gold text on white, no low-contrast gray-on-black blocks).",
+        "Buttons/links/section headings follow a consistent style system across the page."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a Pricing section that clearly shows the monthly fee as \"Rs. 1500\" (English text) and includes a visible call-to-action (e.g., \"Join Now\" or \"Contact Us\").",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "One month fees of the gym is Rs.1500"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Pricing section displays \"Rs. 1500\" exactly as the monthly fee.",
+        "The pricing card/area includes a CTA button that scrolls to the Contact section or opens contact details.",
+        "No other currency is shown for the monthly fee."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a Contact section with gym contact placeholders (phone/email/address) and a simple contact form UI (name, email/phone, message) that validates required fields on the client (no backend submission required).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Build a website for a gym"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section includes visible placeholders for phone, email, and address.",
+        "Form has fields for name and message (and at least one of email/phone) and prevents submission when required fields are empty.",
+        "Submitting the form shows a clear in-app confirmation message (client-side only)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Generate and include static image assets for the website (hero background and a simple logo mark) and render them in the UI from frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Build a website for a gym"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images exist under frontend/public/assets/generated and are referenced directly by the frontend (no backend image serving).",
+        "Hero section uses the hero image as a background or prominent visual.",
+        "Header/hero includes the generated logo image alongside the \"Energy Fitness\" name."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Do not edit any files under frontend/src/components/ui or any immutable paths listed in the system context.",
+    "Backend must remain a single Motoko actor; only add backend features if required for this website (otherwise keep frontend-only)."
+  ],
+  "nonGoals": [
+    "Online payments or subscription checkout.",
+    "Third-party authentication (including social logins).",
+    "Persistent storage of contact form submissions in the backend."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Luxury fitness hero background with a dark/black gym interior and subtle gold lighting accents (energy-fitness-hero-bg.dim_1920x1080.png)",
+      "Minimal modern logo mark featuring an abstract lightning bolt or \"EF\" monogram in gold on transparent background (energy-fitness-logo.dim_512x512.png)"
+    ],
+    "edits": []
+  }
+}

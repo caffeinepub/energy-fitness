@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website project for a gym called \"Energy Fitness\" with a black and golden color theme and displayed monthly fee pricing (Rs. 1500).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Luxury fitness hero background with a dark/black gym interior and subtle gold lighting accents (energy-fitness-hero-bg.dim_1920x1080.png)\n- Minimal modern logo mark featuring an abstract lightning bolt or \"EF\" monogram in gold on transparent background (energy-fitness-logo.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-single-page-marketing-website-for-the-gym-named-energy-fitness-with-clear-navigation-to-page-sections-e-g-home-about-services-pricing-contact",
+      "title": "Create a responsive, single-page marketing website for the gym named \"Energy Fitness\" with clear navigation to page sections (e.g., Home, About, Services, Pricing, Contact).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-consistent-black-and-gold-visual-theme-across-the-site-colors-typography-spacing-buttons-cards-and-ensure-strong-readability-contrast-for-all-text",
+      "title": "Implement a consistent black-and-gold visual theme across the site (colors, typography, spacing, buttons, cards) and ensure strong readability/contrast for all text.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-pricing-section-that-clearly-shows-the-monthly-fee-as-rs-1500-english-text-and-includes-a-visible-call-to-action-e-g-join-now-or-contact-us",
+      "title": "Add a Pricing section that clearly shows the monthly fee as \"Rs. 1500\" (English text) and includes a visible call-to-action (e.g., \"Join Now\" or \"Contact Us\").",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-section-with-gym-contact-placeholders-phone-email-address-and-a-simple-contact-form-ui-name-email-phone-message-that-validates-required-fields-on-the-client-no-backend-submission-required",
+      "title": "Add a Contact section with gym contact placeholders (phone/email/address) and a simple contact form UI (name, email/phone, message) that validates required fields on the client (no backend submission required).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-static-image-assets-for-the-website-hero-background-and-a-simple-logo-mark-and-render-them-in-the-ui-from-frontend-public-assets-generated",
+      "title": "Generate and include static image assets for the website (hero background and a simple logo mark) and render them in the UI from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for the gym \"Energy Fitness\" using a black and golden theme and including the monthly fee (Rs. 1500).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Energy Fitness",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
